@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+<section>
+    <div class="container mx-auto border-black-100 box-border border-4 size-125 shadow-sm border-gray-100/50 p-[48px]">
+        <div >
+            <h1 class="text-[25px] font-bold text-center my-2">Tip Calculator</h1>
+            <p class="my-2">Enter the bill amount and tip percentage to calculate the total.</p>
+        </div>
+        <div class="conainer mx-auto my-2">    
+            <label for="Bill amount ">Bill amount</label>
+            <br>
+            <input type="number"
+            class="rounded-[6px] w-[80%] border-[2px] my-2 border-gray-300 shadow-sm p-1 shadow-cyan-500/50"
+            placeholder="100" id="Bill amount" required>
+        </div>
+        <div class="conainer mx-auto my-2">
+            <label for="Tip percentage">Tip Percentage</label>
+            <br>
+            <input type="number" placeholder="20" required id="Tip percentage"
+            class="rounded-[6px] w-[80%] border-[2px] border-gray-300 shadow-sm p-1 shadow-green-500/50 my-2"
+            minlength="0" maxlength="3">
+        </div>
+        <button class="my-2 rounded-[9px] border-[2px] shadow-green-500/80 text-white w-[400px] shadow-sm p-[10px] bg-[#45a049]">Calculate</button>
+        <p>Total:<span class="font-bold">$200</span></p>
+    </div>
+</section>
+</body>
+</html>

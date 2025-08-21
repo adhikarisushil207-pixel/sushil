@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>//includes and indexOf example
+let numbers= [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+      let fruits = ["apple", "banana", "cherry", "date", "elderberry"];
+
+      let hasBanana = fruits.includes("banana"); //if exist true else false
+      let a = numbers.includes(8);
+      console.log(a);
+      console.log(hasBanana);
+ 
+      let indexOfBanana = fruits.indexOf("mango"); //if exist return index else -1
+      console.log(indexOfBanana);
+     // Spread Operator In Array
+      let cartoons = ["Tom and Jerry", "Mickey Mouse", "SpongeBob SquarePants"];
+ 
+      let fruitsLength = fruits.length;
+      let numbersLength = numbers.length;
+      let joinedArray = fruits.concat(numbers).concat(cartoons);
+      console.log(joinedArray);
+ 
+      // spread operator ...
+ 
+      //   let fruitsWithMango = fruits.push('mango')
+      let fruitsWithMango = [...fruits, "mango"];
+      let fruitsWithMangoAtStart = ["mango", ...fruits];
+ 
+      let joinedArray1 = [fruits, numbers];
+      let joinedArray2 = [...fruits, numbers];
+      let joinedArray3 = [...fruits, ...numbers];
+      let joinedArray4 = [...fruits, ...numbers, ...cartoons];
+ 
+      console.log(joinedArray1);
+      console.log(joinedArray2);
+      console.log(joinedArray3);
+      console.log(joinedArray4);
+ 
+ </script>
+</body>
+</html>

@@ -1,0 +1,164 @@
+/*selector*/
+*{
+    text-decoration: none;
+    font-weight: 500;
+    color: #4D4D4D;
+}
+p{
+    margin: 0;
+    padding: 0;
+}
+.h1{
+    font-size: 21px;
+    font-weight: 700;
+}
+/* element selector */
+body{
+    background-color: white;
+    line-height: 1.5;
+    font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  text-decoration: none;
+}
+.font64px{
+    font-size: 64px;
+    color: #4caf4f;
+}
+.heading{
+    font-weight: 600;
+    font-size: 64px;
+    color: black;
+}
+.btncolorgreen{
+    color: #4caf4f;
+    background-color: white;
+    border: none;
+}
+.align{
+    text-align: center;
+    font-size: 25px;
+}
+.center{
+    text-align: center;
+}
+.space{
+   gap: 3.125rem;
+}
+.liststyle{
+    list-style-type: none;
+}
+.font36px{
+    font-size: 36px;
+}
+.fontcolorgreen{
+    font-size: 25px;
+    color: #4caf4f;
+    text-decoration: none;
+}
+.colorgreen{
+    color: #4caf4f;
+}
+.font{
+    font-size: 21px;
+}
+.bordernone{
+    border: none;
+    background-color: white;
+}
+.display{
+    display: flex;
+    column-gap: 50px;
+}
+.borderradius{
+    border-radius: 4px;
+}
+.font16{
+    font-size: 16px;
+}
+.btncolorwhite{
+    color: white;
+    background-color: #4caf4f;
+    border: none;
+    padding: 14px 32px;
+}
+.font16px{
+    font-size: 16px;
+}
+.font25px{
+    font-size: 25px;
+}
+.justifycont{
+    display: flex;
+}
+.btncolorgray{
+    border: rgb(188, 187, 187);
+    background-color: rgb(51, 49, 49);
+}
+.textdec{
+    text-decoration: none;
+}
+.footerfontcolor{
+    background-color: rgb(34, 33, 33);
+    color: white;
+}
+.border{
+    border: 0;
+}
+.btncolorgreen{
+  color: #4caf4f;
+    font-size: 20px;
+}
+.navbartop{
+    display: flex;
+    justify-content: space-around;
+    padding: 22px 0px;
+}
+.flex{
+    display: flex;
+    justify-content: space-around;
+}
+.margin4px{
+    margin:4px;
+}
+.margin8px{
+    margin: 8px;
+}
+.margin16px{
+    margin: 16px;
+}
+.margin20px{
+    margin: 20px;
+}
+.margin32px{
+    margin: 32px;
+}
+.margin40px{
+    margin: 40px;
+}
+.margin48px{
+    margin: 48px;
+}
+.margin64px{
+    margin: 64px;
+}
+.margin96px{
+    margin: 96px;
+}
+.margin128px{
+    margin: 128px;
+}
+.marginleft{
+    margin-left: 16px;
+}
+.padding64px{
+    padding: 64px;
+}
+.blah{
+    justify-content: space-around;
+    display: flex;
+    align-items: center;
+}
+.white{
+    color: #FFFFFF;
+}

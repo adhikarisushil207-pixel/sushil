@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>String Methods</h1>
+ 
+    <script>
+      //function or method
+      //object
+      var number = 10;
+      var num1 = "10 is";
+      // indexing H-0 e-1 l-2 l-3 o-4
+      var message = "Hello World";
+      var message1 = "    Welcome onboard     ";
+      var trimmedMessage1 = message1.trim(); // Camel Case
+      var lengthOfString = num1.length;
+      var messageLength = message.length;
+      console.log("Length of string", lengthOfString);
+      console.log("Message Length", messageLength);
+      console.log("Onboard Message", message1.length);
+      console.log("Onboard Message without space", message1.trim().length);
+ 
+      console.log("Uppercase", message.toUpperCase());
+      console.log("Lower Case", message.toLowerCase());
+      console.log("Printing H", message[0]);
+      console.log("Printing 0", message[4]);
+      console.log("Printing W", message[6]);
+      console.log("Printing W", message1[6]);
+      console.log("Printing W", trimmedMessage1[0]);
+      console.log("Printing W", trimmedMessage1.charAt(0));
+      var message2 = message.concat(message1);
+      console.log("Concatenated Message", message2);
+    </script>
+  </body>
+</html>
